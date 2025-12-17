@@ -2,7 +2,6 @@ using System;
 using System.Collections;
 using Unity.Collections;
 using Unity.Entities;
-using UnityEditor.Search;
 using UnityEngine;
 public struct GameState
 {

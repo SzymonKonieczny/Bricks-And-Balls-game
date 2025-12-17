@@ -1,5 +1,4 @@
 using Unity.Entities;
-using UnityEditor.Search;
 
 [UpdateInGroup(typeof(InitializationSystemGroup))]
 public partial struct SceneInitSystem : ISystem
